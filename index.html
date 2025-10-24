@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Emil - Forside</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" integrity="sha512-z3gLpd7yknf1YoNbCzqRKc4qyor8gaKU1qmn+CShxbuBusANI9QpRohGBreCFkKxLhei6S9CQXFEbbKuqLg0DA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="Css/style.css">
+  <script src="Js/script.js"></script>
+
+
+  
+</head>
+
+
+<body>
+  style="font-family: Arial, sans-serif; background-color: #f0f4f8; margin: 0; padding: 0;">
+
+    <center style="width: 100%; background-color: #f0f4f8;">
+        <div style="max-width: 600px; margin: 0 auto;">
+            
+            <!-- Hovedcontainer for skjemaet -->
+            <table role="presentation" class="container" cellspacing="0" cellpadding="0" border="0" align="center" style="width: 100%; max-width: 600px; margin: 40px auto; background-color: #ffffff; border-radius: 8px; box-shadow: 0 4px 10px rgba(0,0,0,0.1);">
+                <tr>
+                <td style="padding: 40px;" class="padding-mobile">
+                        <!-- Header-tekst -->
+                        <h1 style="font-size: 28px; color: #333; margin: 0 0 10px; text-align: center;">Bli med i vårt nyhetsbrev</h1>
+                        <p style="font-size: 16px; color: #666; margin: 0 0 30px; text-align: center;">Få eksklusive tilbud, nyheter og mer!</p>
+
+                        <!-- Skjema-elementer -->
+                        <form action="din-serverskript.php" method="post">
+                            <table role="presentation" cellspacing="0" cellpadding="0" border="0" class="full-width">
+                                <!-- Felt for fornavn -->
+                                <tr>
+                                    <td style="padding: 10px 0;">
+                                        <label for="fname" style="display: block; font-size: 14px; color: #555; margin-bottom: 5px;">Fornavn</label>
+                                        <input type="text" id="fname" name="firstname" placeholder="Ditt fornavn" style="width: 100%; padding: 12px; font-size: 16px; border: 1px solid #ddd; border-radius: 4px; box-sizing: border-box;">
+                                    </td>
+                                </tr>
+                                <!-- Felt for e-post -->
+                                <tr>
+                                    <td style="padding: 10px 0;">
+                                        <label for="email" style="display: block; font-size: 14px; color: #555; margin-bottom: 5px;">E-post</label>
+                                        <input type="email" id="email" name="email" placeholder="Din e-postadresse" style="width: 100%; padding: 12px; font-size: 16px; border: 1px solid #ddd; border-radius: 4px; box-sizing: border-box;">
+                                    </td>
+                                </tr>
+
+                                <!-- Knapp for innsending -->
+                                <tr>
+                                    <td style="padding: 20px 0;">
+                                        <button type="submit" class="button" style="width: 100%; background-color: #007bff; color: #ffffff; padding: 15px 25px; border: none; border-radius: 4px; font-size: 18px; font-weight: bold; cursor: pointer; text-transform: uppercase;">
+                                            Meld meg på!
+                                        </button>
+                                    </td>
+                                </tr>
+
+                            </table>
+                        </form>
+
+                        <!-- Personvern-tekst -->
+                        <p style="font-size: 12px; color: #999; text-align: center; margin-top: 20px;">
+                            Vi respekterer personvernet ditt og vil aldri dele din informasjon.
+                        </p>
+                    </td>
+                </tr>
+            </table>
+
+        </div>
+    </center>
+
+  <style>
+.fade {
+  opacity: 0;
+  transition: opacity 1s ease-in-out;
+}
+.fade.show {
+  opacity: 1;
+}
+</style>
+
+<div id="box" class="fade" style="width:100px; height:100px; background:tomato;"></div>
+<button onclick="toggleFade()">Toggle Fade</button>
+
+<script>
+function toggleFade() {
+  document.getElementById('box').classList.toggle('show');
+}
+</script>
+
+    <div class="wave-container" aria-hidden="true">
+    <svg viewBox="0 0 1440 320" preserveAspectRatio="none">
+      <path 
+        d="M0,192L80,202.7C160,213,320,235,480,240C640,245,800,235,960,224C1120,213,1280,203,1360,197.3L1440,192L1440,320L1360,320C1280,320,1120,320,960,320C800,320,640,320,480,320C320,320,160,320,80,320L0,320Z"
+      />
+    </svg>
+  </div>
+    
+
+    <div class="animated-bg"></div>
+
+    <nav class="navbar">
+      <a href="#home" class="nav-button"><i class="fa-solid fa-house"></i>Hjem</a>
+      <a href="#work" class="nav-button"><i class="fa-solid fa-briefcase"></i>Arbeidet Mitt</a>
+      <a href="#about" class="nav-button"><i class="fa-solid fa-user"></i>Om Meg</a>
+      <a href="#contact" class="nav-button"><i class="fa-solid fa-envelope"></i>Ta kontakt</a>
+    </nav>
+
+    <!-- Home Section -->
+    <section id="home" class="content section">
+        <h1>Hei, mitt navn er Emil Alne-Simonsen </h1>
+        <h2>Jeg er 16 år gammel og går VG1 på Informasjonsteknologi og medieproduksjon.</h2>
+    </section>
+
+    <!-- Work Section -->
+    <section id="work" class="work-content section">
+        <h1>Arbeidet Mitt</h1>
+        <p>Her finner du det jeg har arbeidet med.</p>
+        <div class="work-grid">
+            <!-- Her kommer arbeidet ditt -->
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-content section">
+        <h1>Om Meg</h1>
+        <div class="about-section">
+            <h2>Hvem er jeg?</h2>
+            <p>Jeg er en 16 år gammel elev som går på Informasjonsteknologi og medieproduksjon. Jeg er interessert i webutvikling, design og digital innholdsproduksjon. Jeg er også veldig interessert i biler og det er også hva det meste av arbeidet mitt går utover.</p>
+
+            <h2>Mine ferdigheter</h2>
+            <div class="skills">
+                <div class="skill">
+                    <h3>Webutvikling</h3>
+                    <p>HTML, CSS og JavaScript</p>
+            </div>
+                <div class="skill">
+                    <h3>Medieproduksjon</h3>
+                    <p>Video, Foto og Redigering</p>
+                </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-content section">
+        <h1>Ta kontakt</h1>
+        <p>Her kan du kontakte meg. Send gjerne en e-post eller melding.</p>
+        <div class="skills">
+            <div class="skill">
+                <h3><i class="fa-solid fa-envelope"></i> Mail</h3>
+                <p class="contact-info">ealne-simonsen@elev.rogfk.no</p>
+                <form action="din-serverskript.php" method="post" style="font-family: Arial, sans-serif;">
+  <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%">
+    <tr>
+      <td style="padding: 10px;">
+        <label for="fname" style="display: block; margin-bottom: 5px;">Fornavn:</label>
+        <input type="text" id="fname" name="firstname" style="width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 4px; box-sizing: border-box;">
+      </td>
+    </tr>
+    <tr>
+      <td style="padding: 10px;">
+        <label for="email" style="display: block; margin-bottom: 5px;">E-post:</label>
+        <input type="email" id="email" name="email" style="width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 4px; box-sizing: border-box;">
+      </td>
+    </tr>
+    <tr>
+      <td style="padding: 10px; text-align: center;">
+        <button type="submit" style="background-color: #4CAF50; color: white; padding: 12px 20px; border: none; border-radius: 4px; cursor: pointer;">Send</button>
+      </td>
+    </tr>
+  </table>
+</form>
+            </div>
+            <div class="skill">
+                <h3><i class="fa-solid fa-phone"></i> Telefon</h3>
+                <p class="contact-info">+47 413 28 129</p>
+            </div>
+            <div class="skill">
+                <h3><i class="Sosiale Mediar"></i> Sosiale medier</h3>
+                <div class="social-icons">
+                    <a href="https://www.instagram.com/car_spotter_emil/?next=%2F" target="_blank"><i class="fab fa-instagram"></i link="https://www.instagram.com/car_spotter_emil?igsh=MWh6dmZhaWdmNzB5YQ%3D%3D&utm_source=qr"></a>
+                    <a href="https://www.tiktok.com/@emil_a.s" target="_blank"><i class="fab fa-tiktok"></i link="https://www.tiktok.com/@emil_a.s?_t=ZN-90oMsy2wrSM&_r=1"></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+  
+<form action="https://formspree.io/f/mjkanzzv" method="POST">
+  <label for="fornavn">Fornavn:</label><br>
+  <input type="text" id="fornavn" name="fornavn" required><br><br>
+
+  <label for="epost">E-post:</label><br>
+  <input type="email" id="epost" name="epost" required><br><br>
+
+  <label for="melding">Melding:</label><br>
+  <textarea id="melding" name="melding" rows="5" placeholder="Skriv meldingen din her..." required></textarea><br><br>
+
+  <button type="submit">Send</button>
+</form>
+
+
+
+  
+    
+</body>
+</html>
